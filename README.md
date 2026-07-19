@@ -1,2 +1,2 @@
 # PhuKet Province
-Area Focus ofr ZTE XGS
+Area Focus for ZTE XGS
